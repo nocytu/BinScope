@@ -7,7 +7,7 @@ from pathlib import Path
 
 def inspect(path):
     return subprocess.run(
-        [sys.argv[1], "inspect", str(path)], capture_output=True, text=True
+        [sys.argv[1], "inspect", str(path)], capture_output=True, text=True, check=False
     )
 
 
